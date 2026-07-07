@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python (in case anyone runs the tools locally in the repo dir)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node (if anyone adds tooling later)
+node_modules/
+package-lock.json
+
+# Generated outputs
+*.mp4
+*.wav
+*.mp3
+ad-brief.md
+brief-*.md
+vo_*.wav
+music_*.wav
+music_bed*.wav
+
+# Env / secrets
+.env
+.env.*
+!.env.example

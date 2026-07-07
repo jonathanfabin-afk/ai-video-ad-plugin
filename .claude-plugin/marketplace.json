@@ -1,0 +1,15 @@
+{
+  "name": "ai-video-ad-plugin",
+  "owner": {
+    "name": "Jonathan Fabin",
+    "url": "https://github.com/jonathanfabin-afk"
+  },
+  "plugins": [
+    {
+      "name": "ai-video-ad",
+      "source": "./",
+      "description": "End-to-end AI video ad production. Bilingual (EN + HE). Free-first with paid upgrade tiers.",
+      "version": "1.0.0"
+    }
+  ]
+}

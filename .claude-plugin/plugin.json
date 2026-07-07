@@ -1,0 +1,8 @@
+{
+  "name": "ai-video-ad",
+  "version": "1.0.0",
+  "description": "End-to-end AI video ad production for solo operators — free-first, bilingual (English + Hebrew), no GPU required. Walks the user from 'here's what I sell' to a shipped ad.",
+  "author": "Jonathan Fabin",
+  "license": "MIT",
+  "keywords": ["ai-video", "advertising", "marketing", "hebrew", "video-ad", "veo", "kling", "chatterbox"]
+}
